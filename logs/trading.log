@@ -1,0 +1,6 @@
+2026-05-01 12:54:44,202 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-05-01 12:54:44,202 - ERROR - Error placing order: API Secret required for private endpoints
+2026-05-01 13:03:28,272 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-05-01 13:03:28,273 - ERROR - Error placing order: API Secret required for private endpoints
+2026-05-01 13:22:30,453 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-05-01 13:22:31,006 - INFO - Order response: {'orderId': 13095771143, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJde0072c36d595ee9a3c374', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777621950330}
